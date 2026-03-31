@@ -1,0 +1,22 @@
+# STM32CubeIDE
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+*.o
+*.su
+
+# IDE files
+.cproject
+.project
+.settings/
+*.launch
+STM32CubeMX/
+
+# OS
+.DS_Store
+Thumbs.db
